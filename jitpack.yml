@@ -1,0 +1,5 @@
+# JitPack sandbox: this project targets Java 21 (MC 1.21.1).
+jdk:
+  - openjdk21
+install:
+  - ./gradlew publishToMavenLocal --no-daemon

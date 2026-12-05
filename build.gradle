@@ -114,7 +114,10 @@ publishing {
     repositories {
         maven {
             name = 'GitHubPackages'
-            url = uri("https://maven.pkg.github.com/Cimdy0/Cimdy-Core-1.21.1")
+            // Both branches live in the same GitHub repo Cimdy0/Cimdy-Core; the
+            // GITHUB_TOKEN of that repo's workflow can only publish to that repo.
+            // Packages are separated by artifactId, not by repository name.
+            url = uri("https://maven.pkg.github.com/Cimdy0/Cimdy-Core")
             credentials {
                 username = System.getenv('GITHUB_ACTOR') ?: ''
                 password = System.getenv('GITHUB_TOKEN') ?: ''
