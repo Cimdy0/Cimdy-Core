@@ -1,0 +1,6 @@
+# JitPack sandbox: this project targets Java 25 (MC 26.2).
+# Confirm openjdk25 availability against current JitPack docs before tagging.
+jdk:
+  - openjdk25
+install:
+  - ./gradlew publishToMavenLocal --no-daemon

@@ -1,0 +1,29 @@
+# Cimdy's Core — Minecraft 26.2 adapter.
+# Pure metadata lib mod: no @Mod class, no lifecycle callbacks, no content.
+# Values are expanded from gradle.properties by the generateModMetadata task.
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="Cimdy"
+description='''
+Shared UI library for Cimdy's mods (Minecraft 26.2 adapter).
+'''
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[${neo_version},)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"
